@@ -1,7 +1,5 @@
-Welcome to the ocaml-qbf wiki!
-
-Fixes
-=====
+Notes on making ocaml-qbf work
+=============================
 
 oasis: added -fPIC so that a shared stub can be created
 
